@@ -1,0 +1,40 @@
+{
+  "foretag": "Söderljus Elektriska AB",
+  "kortnamn": "Söderljus Elektriska",
+  "bransch": "Elektriker",
+  "ort": "Huddinge",
+  "farg": "#2546f0",
+  "rubrik": "Trygg el för hem och företag i Huddinge",
+  "intro": "Vi utför elinstallationer, felsökning och laddboxar åt privatpersoner, bostadsrättsföreningar och företag i södra Stockholm.",
+  "tjanster": [
+    {
+      "namn": "Elinstallationer",
+      "text": "Nya uttag, belysning och dragning av el vid renovering och nybygge."
+    },
+    {
+      "namn": "Laddboxar",
+      "text": "Installation av laddbox för elbil i villa, radhus och garage."
+    },
+    {
+      "namn": "Felsökning",
+      "text": "Vi hittar felet när säkringen går eller något slutat fungera."
+    },
+    {
+      "namn": "Elcentraler",
+      "text": "Byte av gamla proppskåp till moderna centraler med jordfelsbrytare."
+    },
+    {
+      "namn": "Belysning",
+      "text": "Inom- och utomhusbelysning som planeras efter hur ni använder rummen."
+    },
+    {
+      "namn": "Smarta hem",
+      "text": "Styr belysning och värme från mobilen."
+    }
+  ],
+  "telefon": "08-123 456 78",
+  "epost": "info@soderljus.se",
+  "adress": "Exempelvägen 12\n141 00 Huddinge",
+  "bildkategori": "elektriker",
+  "slug": "exempel"
+}
