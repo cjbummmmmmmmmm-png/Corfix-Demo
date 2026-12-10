@@ -33,11 +33,13 @@
     },
     {
       "namn": "Underentreprenad",
-      "text": "Elarbeten i större bygg och elprojekt."
+      "text": "Elarbeten i större bygg och elprojekt.",
+      "bild": "https://sankteriksel.se/assets/images/subcontracter.webp"
     },
     {
       "namn": "Serviceavtal",
-      "text": "Löpande kontroller och förebyggande underhåll för företag och fastighetsägare."
+      "text": "Löpande kontroller och förebyggande underhåll för företag och fastighetsägare.",
+      "bild": "https://sankteriksel.se/assets/images/serviceavtal.webp"
     }
   ],
   "om": "Varje installation planeras noggrant, dokumenteras korrekt och utförs med samma höga standard.",

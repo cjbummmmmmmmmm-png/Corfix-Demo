@@ -78,7 +78,7 @@ async function main() {
   let logo = isUrl(d.logo) ? d.logo : '';
   if (inline && logo) logo = (await toData(logo)) || '';
 
-  const img = (b, cls = '', alt = '') => `<figure class="ph ${cls}"><img src="${esc(b.src)}" alt="${esc(alt)}" loading="${cls.includes('m') ? 'eager' : 'lazy'}"${b.fallback ? ` onerror="this.onerror=null;this.src='${esc(b.fallback)}';this.parentNode.classList.add('ex')"` : ''}>${b.egen ? '' : ''}</figure>`;
+  const img = (b, cls = '', alt = '') => `<figure class="ph ${cls}"><img src="${esc(b.src)}" alt="${esc(alt)}" loading="${cls.includes('m') ? 'eager' : 'lazy'}"${b.fallback ? ` data-fb="${esc(b.fallback)}"` : ''}></figure>`;
   const ikon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   const allaEgna = bilder.every(b => b.egen);
 
@@ -363,6 +363,15 @@ footer a{text-decoration:underline}
   const fan = document.querySelector('.fan');
   const fit = () => { fan.style.height = ''; const r = fan.getBoundingClientRect(), ledigt = innerHeight - (r.top + scrollY) - 24; if (r.height > ledigt) fan.style.height = Math.max(110, ledigt) + 'px'; };
   fit(); addEventListener('resize', fit);
+  // Egna bilder som inte går att visa (blockerade, saknas, tomma eller för långsamma) byts mot en branschbild
+  const byt = im => { if (!im.dataset.fb) return; im.src = im.dataset.fb; im.removeAttribute('data-fb'); im.parentNode.classList.add('ex'); };
+  document.querySelectorAll('img[data-fb]').forEach(im => {
+    const ok = () => im.complete && im.naturalWidth > 40;
+    if (im.complete && !ok()) byt(im);
+    im.addEventListener('error', () => byt(im));
+    im.addEventListener('load', () => { if (!ok()) byt(im); });
+    setTimeout(() => { if (im.dataset.fb && !ok() && (im.getBoundingClientRect().top < innerHeight * 2)) byt(im); }, 8000);
+  });
   addEventListener('scroll', () => nav.classList.toggle('sc', scrollY > 10), { passive: true });
   const els = document.querySelectorAll('.rv');
   if ('IntersectionObserver' in window) {
