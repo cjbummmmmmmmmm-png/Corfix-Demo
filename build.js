@@ -165,7 +165,7 @@ nav .btn{padding:11px 18px;font-size:15px}
 @media(max-width:820px){.nl,.nr{display:none}}
 </style>
 <div class="hdr" id="hdr">
-<div class="top"><div class="wrap"><span class="lbl">Demo hemsida till&nbsp;<b>${esc(kortnamn)}</b></span><span class="by">Gjord av CorFix, <a href="https://corfix.se">corfix.se</a></span><span class="dtl"><span class="dt">Demotext</span> = fylls i av er</span></div></div>
+<div class="top"><div class="wrap"><span class="lbl">Demo hemsida till&nbsp;<b>${esc(kortnamn)}</b></span><span class="by">Gjord av CorFix, inte deras officiella sida. <a href="https://corfix.se">corfix.se</a></span><span class="dtl"><span class="dt">Demotext</span> = fylls i av er</span></div></div>
 <nav id="nav"><div class="wrap">
   <a class="logo" href="#top" data-alt="${esc(`<i>${esc(initialer)}</i>${esc(kortnamn)}`)}">${logo ? `<img src="${esc(logo)}" alt="${esc(kortnamn)}" onerror="this.parentNode.innerHTML=this.parentNode.dataset.alt">` : `<i>${esc(initialer)}</i>${esc(kortnamn)}`}</a>
   <div class="nl"><a href="#tjanster">Tjänster</a><a href="#om">Om oss</a><a href="#kontakt">Kontakt</a></div>
@@ -354,7 +354,7 @@ footer a{text-decoration:underline}
 </style>
 <footer><div class="wrap">
   <span>© ${new Date().getFullYear()} ${esc(d.foretag)}</span>
-  <span>Förslag framtaget av <a href="https://corfix.se">CorFix</a>.${allaEgna ? '' : ' Exempelbilder från Unsplash.'}</span>
+  <span>Detta är en demo gjord av <a href="https://corfix.se">CorFix</a> och inte ${esc(d.foretag)}s officiella hemsida.${(logo || bilder.some(b => b.egen)) ? ` Logga och bilder visas från ${esc(kortnamn)}s egen hemsida.` : ''}${allaEgna ? '' : ' Exempelbilder från Unsplash.'}</span>
 </div></footer>
 
 <script>{
