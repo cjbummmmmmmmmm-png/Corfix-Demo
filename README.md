@@ -1,6 +1,6 @@
 # CorFix demosidor
 
-Demohemsidor som CorFix bygger åt företag i säljutskicken. Sidorna publiceras med GitHub Pages på demo.corfix.se, till exempel demo.corfix.se/foretagsnamn.
+Demohemsidor som CorFix bygger åt företag i säljutskicken. Sidorna publiceras med GitHub Pages på demo.corfix.se, till exempel demo.corfix.se/foretagsnamn. Exempelsidan finns på demo.corfix.se/exempel.
 
 ## Skapa en demosida
 
