@@ -1,0 +1,54 @@
+{
+  "slug": "kw-bilservice",
+  "foretag": "KW Bilservice i Stockholm AB",
+  "kortnamn": "KW Bilservice",
+  "bransch": "Bilverkstad",
+  "ort": "Kungens Kurva",
+  "bildkategori": "bilverkstad",
+  "bilder": [
+    "https://kwbilservice.se/wp-content/uploads/2026/11/verkstadkwbilservice--scaled.webp",
+    "https://kwbilservice.se/wp-content/uploads/2026/10/mekaniker-ler-under-bil-pa-lyft.webp",
+    "https://kwbilservice.se/wp-content/uploads/2026/11/tekniker-bilmotor-e1793614777386.webp"
+  ],
+  "rubrik": "Auktoriserad märkesverkstad i Huddinge",
+  "intro": "Service och reparationer för Volkswagen, Audi, SEAT, SKODA och CUPRA, med originaldelar.",
+  "tjanster": [
+    {
+      "namn": "Bilservice",
+      "text": "Oljebyte, kamrem, tändstift och annan service.",
+      "bild": "https://kwbilservice.se/wp-content/uploads/2026/10/mekaniker-felsoker-med-diagnosverktyg-768x511.webp"
+    },
+    {
+      "namn": "Däckservice",
+      "text": "Däckbyte, hjulinställning, nya däck och däckhotell.",
+      "bild": "https://kwbilservice.se/wp-content/uploads/2026/10/dackhotell-medarbetare-vid-dackhyllor-768x511.webp"
+    },
+    {
+      "namn": "Bilglas",
+      "text": "Lagning av stenskott och byte av vindruta.",
+      "bild": "https://kwbilservice.se/wp-content/uploads/2026/10/vindrutebyte-med-sugkoppar-768x511.webp"
+    },
+    {
+      "namn": "Elbilsservice",
+      "text": "Service av batteri, bromsar och däck på elbilar."
+    },
+    {
+      "namn": "AC-service",
+      "text": "Påfyllning och service så att kylan fungerar igen."
+    },
+    {
+      "namn": "Garantiservice",
+      "text": "Service enligt tillverkarens program så att garantin gäller."
+    }
+  ],
+  "om": "Auktoriserad märkesverkstad i Kungens Kurva sedan 1984, med egen glasmästare och specialister på elbilar.",
+  "fordelar": [
+    "Originaldelar",
+    "Egen glasmästare",
+    "Elbilsspecialister"
+  ],
+  "telefon": "08-531 893 60",
+  "epost": "info@kwbilservice.se",
+  "adress": "Kungens kurvaleden 3\n141 75 Kungens Kurva",
+  "oppettider": "Mån till tors 07.00 till 16.30\nFredag 07.00 till 15.00"
+}
