@@ -1,0 +1,34 @@
+{
+  "slug": "varmdonaprapaterna",
+  "foretag": "Värmdönaprapaterna i Gustavsberg AB",
+  "kortnamn": "Värmdönaprapaterna",
+  "bransch": "Klinik",
+  "ort": "Gustavsberg",
+  "bildkategori": "klinik",
+  "logo": "https://d1da7yrcucvk6m.cloudfront.net/sites/437/template_assets/logo_(1).png?v=1788412744368",
+  "rubrik": "Legitimerade naprapater i Gustavsberg",
+  "intro": "Värmdönaprapaterna behandlar akut och långvarig smärta i rygg, nacke, axlar och leder.",
+  "tjanster": [
+    {
+      "namn": "Naprapatbehandling",
+      "text": "Manuell behandling som ökar rörligheten i rygg och nacke."
+    },
+    {
+      "namn": "Rehabilitering",
+      "text": "Rehabilitering och artrosskola."
+    },
+    {
+      "namn": "Massage",
+      "text": "Massage hos klinikens terapeuter."
+    },
+    {
+      "namn": "Psykolog",
+      "text": "Samtal med legitimerad psykolog, på plats eller digitalt."
+    }
+  ],
+  "om": "Värmdönaprapaterna är en klinik i Gustavsberg som grundades av legitimerade naprapaten Elisabeth Blomdahl. Kliniken har lång erfarenhet och hög kundnöjdhet.",
+  "telefon": "08-570 395 17",
+  "epost": "info@varmdonaprapaterna.se",
+  "adress": "Chamottevägen 13\n134 40 Gustavsberg",
+  "oppettider": "Mån till fre 07.30 till 18.00"
+}

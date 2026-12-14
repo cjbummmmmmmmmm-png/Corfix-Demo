@@ -1,0 +1,57 @@
+{
+  "slug": "nynas-stadhjalp",
+  "foretag": "Nynäs Städhjälp & Service AB",
+  "kortnamn": "Nynäs Städhjälp",
+  "bransch": "Städ",
+  "ort": "Nynäshamn",
+  "bildkategori": "stad",
+  "logo": "https://www.nynas-stad.se/wp-content/uploads/2023/01/cropped-nynas-logo-2.png",
+  "bilder": [
+    "https://www.nynas-stad.se/wp-content/uploads/2024/05/bannerr-1.jpeg",
+    "https://www.nynas-stad.se/wp-content/uploads/2025/08/Teamet-Forsta-sida.jpg-2-scaled.jpg",
+    "https://www.nynas-stad.se/wp-content/uploads/2024/05/Hemstadning.jpg",
+    "https://www.nynas-stad.se/wp-content/uploads/2024/05/Stortstadning.jpg",
+    "https://www.nynas-stad.se/wp-content/uploads/2024/04/Kontorsstadning-1.jpg",
+    "https://www.nynas-stad.se/wp-content/uploads/2024/04/Byggstadning.jpg"
+  ],
+  "rubrik": "Noggrann städhjälp i Nynäshamn",
+  "intro": "Nynäs Städhjälp städar hem, kontor och trapphus åt privatpersoner och företag i Nynäshamn med omnejd.",
+  "tjanster": [
+    {
+      "namn": "Hemstädning",
+      "text": "Regelbunden städning av hemmet.",
+      "bild": "https://www.nynas-stad.se/wp-content/uploads/2024/05/Hemstadning.jpg"
+    },
+    {
+      "namn": "Storstädning",
+      "text": "Grundlig städning av hela bostaden.",
+      "bild": "https://www.nynas-stad.se/wp-content/uploads/2024/05/Stortstadning.jpg"
+    },
+    {
+      "namn": "Kontorsstädning",
+      "text": "Städning av kontor och arbetsplatser.",
+      "bild": "https://www.nynas-stad.se/wp-content/uploads/2024/04/Kontorsstadning-1.jpg"
+    },
+    {
+      "namn": "Flyttstädning",
+      "text": "Städning när du flyttar ut."
+    },
+    {
+      "namn": "Byggstädning",
+      "text": "Städning efter bygge och renovering.",
+      "bild": "https://www.nynas-stad.se/wp-content/uploads/2024/04/Byggstadning.jpg"
+    },
+    {
+      "namn": "Trappstädning",
+      "text": "Städning av trapphus.",
+      "bild": "https://www.nynas-stad.se/wp-content/uploads/2024/04/Trappstadning.jpg"
+    }
+  ],
+  "om": "Nynäs Städhjälp har över tio års erfarenhet av städning i Nynäshamn och närliggande områden. Fokus ligger på noggrann städning och nöjda kunder.",
+  "fordelar": [
+    "RUT-avdrag på arbetskostnaden",
+    "Privatpersoner och företag"
+  ],
+  "telefon": "076-923 11 68",
+  "epost": "info@nynas-stad.se"
+}

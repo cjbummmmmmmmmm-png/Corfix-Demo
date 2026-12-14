@@ -1,0 +1,47 @@
+{
+  "slug": "tullinge-ror",
+  "foretag": "Tullinge Rör AB",
+  "kortnamn": "Tullinge Rör",
+  "bransch": "Rörmokare",
+  "ort": "Tullinge",
+  "bildkategori": "rormokare",
+  "logo": "https://tullingeror.wpenginepowered.com/wp-content/uploads/2018/04/tullingeror_logo_svart_600_2.png",
+  "rubrik": "Auktoriserad VVS-firma i Tullinge",
+  "intro": "Tullinge Rör hjälper privatpersoner, företag och bostadsrättsföreningar med VVS-arbeten i Huddinge och Stockholmsområdet.",
+  "tjanster": [
+    {
+      "namn": "Rörmokare",
+      "text": "Reparationer, avloppsrensning och service på rör."
+    },
+    {
+      "namn": "VVS-montör",
+      "text": "Installation av toalett, dusch, tvättmaskin och liknande."
+    },
+    {
+      "namn": "Badrumsrenovering",
+      "text": "Renovering av badrum."
+    },
+    {
+      "namn": "Bergvärme",
+      "text": "Installation av bergvärmepumpar."
+    },
+    {
+      "namn": "Luftvärmepump",
+      "text": "Installation av luftvärmepumpar."
+    },
+    {
+      "namn": "Serviceavtal",
+      "text": "Regelbunden VVS-service för företag och bostadsrättsföreningar."
+    }
+  ],
+  "om": "Tullinge Rör grundades 1950 och är ett auktoriserat VVS-företag med kontor och lager i Tullinge. Företaget är medlem i Svenska Värmepumpsföreningen.",
+  "fordelar": [
+    "Över 75 år i branschen",
+    "ROT-avdrag",
+    "Serviceavtal"
+  ],
+  "telefon": "08-778 00 15",
+  "epost": "info@tullingeror.se",
+  "adress": "Bernströmsvägen 2\n146 38 Tullinge",
+  "oppettider": "Mån till fre 07.00 till 16.00"
+}

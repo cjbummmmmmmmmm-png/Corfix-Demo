@@ -1,0 +1,43 @@
+{
+  "slug": "adamsson-redovisning",
+  "foretag": "Adamsson Redovisning och Konsult AB",
+  "kortnamn": "Adamsson Redovisning",
+  "bransch": "Redovisning",
+  "ort": "Haninge",
+  "bildkategori": "redovisning",
+  "rubrik": "Personlig redovisningsbyrå i Haninge",
+  "intro": "Adamsson Redovisning hjälper företag i Stockholm med bokföring, bokslut, lön och deklaration, på plats eller digitalt.",
+  "tjanster": [
+    {
+      "namn": "Bokföring",
+      "text": "Löpande bokföring varje månad."
+    },
+    {
+      "namn": "Bokslut",
+      "text": "Bokslut och årsredovisning."
+    },
+    {
+      "namn": "Löneadministration",
+      "text": "Löner enligt lag och kollektivavtal."
+    },
+    {
+      "namn": "Deklaration",
+      "text": "Deklarationer och avdrag."
+    },
+    {
+      "namn": "Ekonomistyrning",
+      "text": "Analys, budget och rådgivning."
+    },
+    {
+      "namn": "Interim inköpschef",
+      "text": "Genomgång av leverantörer och kostnader."
+    }
+  ],
+  "om": "Adamsson Redovisning och Konsult utgår från Haninge och arbetar med företag i Stockholm och digitalt. Byrån är Fortnoxcertifierad och kombinerar personlig kontakt med digitala rutiner.",
+  "fordelar": [
+    "Fortnoxcertifierad",
+    "Personlig kontakt"
+  ],
+  "telefon": "076-022 27 37",
+  "epost": "nadim@adamssonreko.se"
+}

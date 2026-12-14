@@ -1,0 +1,50 @@
+{
+  "slug": "vvs-fixarna",
+  "foretag": "VVS-Fixarna Eriksson AB",
+  "kortnamn": "VVS Fixarna",
+  "bransch": "Rörmokare",
+  "ort": "Haninge",
+  "bildkategori": "rormokare",
+  "logo": "https://www.vvs-fixarna.se/wp-content/uploads/2025/12/VVS-Fixarna-logga.png",
+  "bilder": [
+    "https://www.vvs-fixarna.se/wp-content/uploads/2025/12/29.jpg",
+    "https://www.vvs-fixarna.se/wp-content/uploads/2026/03/om-oss-1-scaled.jpg"
+  ],
+  "rubrik": "Rörmokare med jour i Stockholm",
+  "intro": "VVS Fixarna hjälper privatpersoner och företag i Stockholmsområdet med VVS-service, installationer och akuta reparationer.",
+  "tjanster": [
+    {
+      "namn": "Avloppsrensning",
+      "text": "Rensning av stopp så att avloppet fungerar igen."
+    },
+    {
+      "namn": "Jour dygnet runt",
+      "text": "Utryckning vid läckage, stopp i avlopp och andra akuta fel."
+    },
+    {
+      "namn": "Diskmaskin",
+      "text": "Diskmaskinen installeras korrekt och säkert."
+    },
+    {
+      "namn": "Värmepump",
+      "text": "Installation av värmepump."
+    },
+    {
+      "namn": "Rörinspektion",
+      "text": "Inspektion av rör och avlopp."
+    },
+    {
+      "namn": "Stambyte",
+      "text": "Byte av stammar i bostäder och fastigheter."
+    }
+  ],
+  "om": "VVS Fixarna är rörmokare i Stockholmsområdet med många års erfarenhet inom VVS-branschen. Företaget lämnar garanti på utfört arbete och är fullt försäkrat.",
+  "fordelar": [
+    "Jour dygnet runt",
+    "Garanti och full försäkring",
+    "ROT-avdrag"
+  ],
+  "telefon": "08-410 699 88",
+  "epost": "kontakt@vvs-fixarna.se",
+  "oppettider": "Jour dygnet runt, alla dagar"
+}

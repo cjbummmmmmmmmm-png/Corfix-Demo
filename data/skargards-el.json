@@ -1,0 +1,51 @@
+{
+  "slug": "skargards-el",
+  "foretag": "Skärgårds EL AB",
+  "kortnamn": "Skärgårds EL",
+  "bransch": "Elektriker",
+  "ort": "Värmdö",
+  "bildkategori": "elektriker",
+  "logo": "https://impro.usercontent.one/appid/oneComWsb/domain/skargardsel.se/media/skargardsel.se/onewebmedia/logga.jpg?etag=%22d8d89-661ebfc2%22&sourceContentType=image%2Fjpeg&ignoreAspectRatio&resize=492%2B123&quality=85",
+  "bilder": [
+    "https://impro.usercontent.one/appid/oneComWsb/domain/skargardsel.se/media/skargardsel.se/onewebmedia/Nya%20bilder/IMG_3035_v1.jpeg?etag=W%2F%22147099-69c294ef%22&sourceContentType=image%2Fjpeg&ignoreAspectRatio&resize=525%2B700&extract=0%2B170%2B525%2B479&quality=85",
+    "https://impro.usercontent.one/appid/oneComWsb/domain/skargardsel.se/media/skargardsel.se/onewebmedia/IMG_7062_v1.JPEG?etag=W%2F%221a334e-69c2e46c%22&sourceContentType=image%2Fjpeg&ignoreAspectRatio&resize=680%2B510&extract=0%2B10%2B680%2B420&quality=85"
+  ],
+  "rubrik": "Familjeägd elfirma i skärgården",
+  "intro": "Skärgårds EL utför elarbeten åt privatpersoner, företag och bostadsrättsföreningar på Värmdö, i Stockholm och i skärgården.",
+  "tjanster": [
+    {
+      "namn": "Elinstallation",
+      "text": "Elinstallationer i nya och befintliga hus."
+    },
+    {
+      "namn": "Solceller",
+      "text": "Kompletta solcellslösningar för privatpersoner, företag och föreningar."
+    },
+    {
+      "namn": "Laddboxar",
+      "text": "Installation av laddbox för elbil."
+    },
+    {
+      "namn": "Felsökning",
+      "text": "Felsökning av elfel, även i äldre sommarstugor."
+    },
+    {
+      "namn": "Elbesiktning",
+      "text": "Besiktning av elanläggningar och solcellsanläggningar."
+    },
+    {
+      "namn": "Smarta hem",
+      "text": "Lösningar för att styra hemmet smart."
+    }
+  ],
+  "om": "Skärgårds EL är ett familjeägt elföretag på Värmdö med över 25 års erfarenhet. Med egna arbetsbåtar tar de sig även ut till öarna i skärgården.",
+  "fordelar": [
+    "Egna arbetsbåtar ut i skärgården",
+    "Över 25 års erfarenhet",
+    "Serviceavtal"
+  ],
+  "telefon": "08-410 210 70",
+  "epost": "kontakt@skargardsel.se",
+  "adress": "Saltarö Alléväg 1\n139 54 Värmdö",
+  "oppettider": "Mån till fre 09.00 till 15.00"
+}

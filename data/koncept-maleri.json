@@ -1,0 +1,47 @@
+{
+  "slug": "koncept-maleri",
+  "foretag": "JY Koncept Måleri AB",
+  "kortnamn": "Koncept Måleri",
+  "bransch": "Målare",
+  "ort": "Värmdö",
+  "bildkategori": "malare",
+  "logo": "https://konceptmaleri.se/logo-v2.png",
+  "rubrik": "Etablerad målerifirma på Värmdö",
+  "intro": "Koncept Måleri utför måleri och tapetsering åt privatpersoner, företag och bostadsrättsföreningar i Stockholm med omnejd.",
+  "tjanster": [
+    {
+      "namn": "Invändigt måleri",
+      "text": "Målning av väggar, tak och snickerier inomhus."
+    },
+    {
+      "namn": "Utvändigt måleri",
+      "text": "Fasadmålning på villor och byggnader i trä, puts och metall."
+    },
+    {
+      "namn": "Tapetsering",
+      "text": "Tapetsering med förarbete och slutkontroll."
+    },
+    {
+      "namn": "Sprutmålning",
+      "text": "Sprutmålning av stora ytor, snickerier och tak."
+    },
+    {
+      "namn": "Dekorationsmålning",
+      "text": "Dekorativa effekter och accentväggar."
+    },
+    {
+      "namn": "Ny- och tillbyggnad",
+      "text": "Komplett måleri vid nybygge och tillbyggnad, med färgrådgivning."
+    }
+  ],
+  "om": "Koncept Måleri är en etablerad målerifirma med bas i Djurhamn på Värmdö. Firman arbetar mest med nybyggen och tillbyggnader och hjälper till med val av färg och material.",
+  "fordelar": [
+    "Färgrådgivning ingår",
+    "Tydliga offerter utan dolda kostnader",
+    "Godkänd för F-skatt"
+  ],
+  "telefon": "070-443 15 23",
+  "epost": "info@konceptmaleri.se",
+  "adress": "Jessens Backe 27\n139 75 Djurhamn",
+  "oppettider": "Vardagar 07.00 till 17.00"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "maroni-redovisningsbyra",
+  "foretag": "Maroni Redovisningsbyrå AB",
+  "kortnamn": "Maroni",
+  "bransch": "Redovisning",
+  "ort": "Stockholm",
+  "bildkategori": "redovisning",
+  "logo": "https://maroni.se/wp-content/uploads/2025/03/maroni_logo_250x100.png",
+  "bilder": [
+    "https://maroni.se/wp-content/uploads/2026/10/maroni-team-webb.webp"
+  ],
+  "rubrik": "Familjeägd redovisningsbyrå i Stockholm",
+  "intro": "Maroni hjälper företag med redovisning, lön, bokslut och rådgivning, med kontor i Stockholm och Handen.",
+  "tjanster": [
+    {
+      "namn": "Redovisning",
+      "text": "Bokföring och redovisning med digitala verktyg."
+    },
+    {
+      "namn": "Lönehantering",
+      "text": "Hantering och rapportering av löner."
+    },
+    {
+      "namn": "Bokslut och deklaration",
+      "text": "Bokslut, årsredovisning och deklaration."
+    },
+    {
+      "namn": "Företagsrådgivning",
+      "text": "Strategisk rådgivning och ekonomisk analys."
+    },
+    {
+      "namn": "Outsourcing",
+      "text": "Lämna över hela eller delar av ekonomifunktionen."
+    },
+    {
+      "namn": "Juridisk rådgivning",
+      "text": "Juridisk rådgivning i samarbete med Allt om Juridik."
+    }
+  ],
+  "om": "Maroni är en familjeägd redovisningsbyrå som funnits sedan 1989. Byrån är auktoriserad och erbjuder service på svenska och polska.",
+  "fordelar": [
+    "Auktoriserad redovisningsbyrå",
+    "Service på svenska och polska",
+    "Kontor i Stockholm och Handen"
+  ],
+  "telefon": "08-777 85 80",
+  "epost": "info@maroni.se",
+  "adress": "Folkungagatan 93\n116 30 Stockholm",
+  "oppettider": "Mån till tor 08.30 till 16.00, fre 08.30 till 15.00"
+}

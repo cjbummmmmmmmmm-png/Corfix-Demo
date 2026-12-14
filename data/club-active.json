@@ -1,0 +1,54 @@
+{
+  "slug": "club-active",
+  "foretag": "Club Active",
+  "kortnamn": "Club Active",
+  "bransch": "Gym",
+  "ort": "Åkersberga",
+  "bildkategori": "gym",
+  "bilder": [
+    "https://clubactive.se/wp-content/uploads/2023/10/Club-Active-3-scaled.jpeg",
+    "https://clubactive.se/wp-content/uploads/2023/10/Club-Active-105-scaled.jpeg",
+    "https://clubactive.se/wp-content/uploads/2023/10/Club-Active-73-scaled.jpeg",
+    "https://clubactive.se/wp-content/uploads/2023/10/Club-Active-32-scaled.jpeg",
+    "https://clubactive.se/wp-content/uploads/2020/01/20200112-DSC_6743-scaled.jpg",
+    "https://clubactive.se/wp-content/uploads/2026/05/Luna2_860x573.jpg"
+  ],
+  "rubrik": "Lugn och personlig träning i Åkersberga",
+  "intro": "Club Active är ett gym i centrala Åkersberga med lugn atmosfär, där även nybörjare får hjälp att komma igång.",
+  "tjanster": [
+    {
+      "namn": "Milon",
+      "text": "Digital cirkelträning där maskinerna minns inställningar och vikter."
+    },
+    {
+      "namn": "Power Plate",
+      "text": "Vibrationsträning på Power Plate."
+    },
+    {
+      "namn": "SensoPRO",
+      "text": "Balans- och koordinationsträning med tester som visar utvecklingen.",
+      "bild": "https://clubactive.se/wp-content/uploads/2026/05/Luna2_860x573.jpg"
+    },
+    {
+      "namn": "PT i smågrupp",
+      "text": "Personlig träning i liten grupp."
+    },
+    {
+      "namn": "InBody",
+      "text": "Kroppsanalys av muskelmassa, fettprocent och vätska."
+    },
+    {
+      "namn": "Kickstart",
+      "text": "Startprogram under åtta veckor."
+    }
+  ],
+  "om": "Club Active ligger centralt i Åkersberga och hjälper nybörjare att komma igång och träna rätt. Medlemmar kan träna alla dagar mellan 05.00 och 23.00.",
+  "fordelar": [
+    "Träna alla dagar 05.00 till 23.00",
+    "Viktprogram individuellt eller i grupp"
+  ],
+  "telefon": "08-540 883 30",
+  "epost": "info@clubactive.se",
+  "adress": "Sågvägen 4\n184 40 Åkersberga",
+  "oppettider": "Träning alla dagar 05.00 till 23.00. Reception mån till fre 10.00 till 12.00 och 15.00 till 17.00"
+}

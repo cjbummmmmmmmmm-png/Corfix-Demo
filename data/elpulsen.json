@@ -1,0 +1,43 @@
+{
+  "slug": "elpulsen",
+  "foretag": "Elpulsen AB",
+  "kortnamn": "Elpulsen",
+  "bransch": "Elektriker",
+  "ort": "Ekerö",
+  "bildkategori": "elektriker",
+  "logo": "https://lh3.googleusercontent.com/aida-public/AB6AXuA2J0PB7DABjZWqINepL_0eciRXRdBOGWPKAiIqqW8Bt_Uz3g-_bmVuOxGZTHK1KLE4T9Ajp3yNcE_mfVwMXEwi7hVgyHytlElrq5ChBewkail5pkUZQviRAHFGkK7Px6YMhLnInOs_ZjixbArcX7GIMqVHuwbU5H1CJWEqgWev0xt6PZ_Yzx3Q3fv-ubMEOGi_Qv0He9Uoeo7ocKRtprYI24XsEEj6WpH_9GY-Xgzg_xTroCOeEkEAZkztpOIqonZ_PQS3Zr_5s-4",
+  "rubrik": "Certifierade elektriker på Ekerö",
+  "intro": "Elpulsen utför elinstallationer åt privatpersoner, bostadsrättsföreningar och företag, från mindre jobb till industri.",
+  "tjanster": [
+    {
+      "namn": "Elinstallation",
+      "text": "Elcentraler, kök- och badrumsrenovering och belysningssystem."
+    },
+    {
+      "namn": "Laddboxar",
+      "text": "Smarta laddboxar för villor och bostadsrättsföreningar."
+    },
+    {
+      "namn": "Service och underhåll",
+      "text": "Felsökning, reparation och serviceavtal för föreningar och företag."
+    },
+    {
+      "namn": "Smarta hem",
+      "text": "Styr belysning, värme och säkerhet från mobilen."
+    },
+    {
+      "namn": "Solceller",
+      "text": "Installation av solceller."
+    }
+  ],
+  "om": "Elpulsen är ett familjeägt elinstallationsföretag på Ekerö som grundades av Jimmy Norberg. Alla elektriker är certifierade och arbetar enligt gällande standarder.",
+  "fordelar": [
+    "ROT-avdrag på arbetskostnaden",
+    "Jour dygnet runt",
+    "Tydliga offerter utan dolda kostnader"
+  ],
+  "telefon": "08-37 36 49",
+  "epost": "info@elpulsen.se",
+  "adress": "Brunnavägen 33\n178 37 Ekerö",
+  "oppettider": "Mån till fre 07.00 till 17.00"
+}
