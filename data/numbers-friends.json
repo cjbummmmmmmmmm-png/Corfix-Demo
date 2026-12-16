@@ -1,0 +1,21 @@
+{
+  "slug": "numbers-friends",
+  "foretag": "Numbers & Friends AB",
+  "kortnamn": "Numbers & Friends",
+  "bransch": "Redovisning",
+  "ort": "Åkersberga",
+  "bildkategori": "redovisning",
+  "logo": "https://impro.usercontent.one/appid/oneComWsb/domain/numbersfriends.se/media/numbersfriends.se/onewebmedia/Numbers_Friends_Main_Logo.png?etag=%2223ac5-6012bda1%22&sourceContentType=image%2Fpng&quality=85",
+  "rubrik": "Digital redovisning för företag i Åkersberga",
+  "intro": "Numbers & Friends hjälper företag med bokföring, lön och bokslut och arbetar digitalt och proaktivt.",
+  "tjanster": [
+    { "namn": "Redovisning", "text": "Löpande bokföring som fungerar i vardagen." },
+    { "namn": "Lön och HR", "text": "Hjälp med löpande löner och ekonomiska HR-frågor." },
+    { "namn": "Affärsrådgivning", "text": "Kartläggning av verksamheten och planering av investeringar." },
+    { "namn": "Bokslut och deklaration", "text": "Bokslut och deklaration med koll på avdragen." },
+    { "namn": "Fullservice", "text": "Stöd hela vägen från företagsstart till avveckling." }
+  ],
+  "om": "Numbers & Friends är en redovisningsbyrå som hjälper företag att planera ekonomin med digitala verktyg.",
+  "telefon": "073-696 14 36",
+  "epost": "petra@numbersfriends.se"
+}

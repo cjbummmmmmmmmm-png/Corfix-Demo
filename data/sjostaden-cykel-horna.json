@@ -1,0 +1,26 @@
+{
+  "slug": "sjostaden-cykel-horna",
+  "foretag": "Sjöstaden Cykel Hörna AB",
+  "kortnamn": "Sjöstaden Cykel Hörna",
+  "bransch": "Cykelbutik",
+  "ort": "Hammarby Sjöstad",
+  "bildkategori": "butik",
+  "farg": "#4d8a3a",
+  "logo": "https://sjostancykel.se/__l5e/assets-v1/5f04b033-34a1-482f-a716-8ca9ee93c4ab/sjostaden-cykel-logo.png",
+  "rubrik": "Cykelbutik och verkstad i Hammarby Sjöstad",
+  "intro": "Här hittar du cyklar, elcyklar och tillbehör, och en verkstad där du kan komma förbi utan att boka tid.",
+  "tjanster": [
+    { "namn": "Verkstad", "text": "Drop in, ingen tidsbokning behövs." },
+    { "namn": "Cyklar", "text": "Cyklar för pendling, vardag och träning." },
+    { "namn": "Elcyklar", "text": "Elcyklar med motorer som verkstaden kan serva." },
+    { "namn": "Tillbehör", "text": "Hjälmar, lås och belysning." },
+    { "namn": "Reservdelar", "text": "Slangar, kedjor och bromsar." },
+    { "namn": "Skidservice", "text": "Slipning, stenslipning och vallning." }
+  ],
+  "om": "Sjöstaden Cykel Hörna är en lokal butik i Hammarby Sjöstad med personlig service. Verkstaden servar elsystem från bland annat Bosch, Shimano och Yamaha.",
+  "fordelar": ["Drop in i verkstaden", "Mekaniker med minst fem års erfarenhet", "Uthyrning av cyklar och skidor"],
+  "telefon": "08-662 95 60",
+  "epost": "kontakt@sjostancykel.se",
+  "adress": "Hammarby allé 115\n120 64 Stockholm",
+  "oppettider": "Mån till fre 10 till 18"
+}

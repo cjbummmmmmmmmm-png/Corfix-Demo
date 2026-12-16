@@ -1,0 +1,27 @@
+{
+  "slug": "akerstorp-bilverkstad",
+  "foretag": "Åkerstorp Bilverkstad AB",
+  "kortnamn": "Åkerstorp Bilverkstad",
+  "bransch": "Bilverkstad",
+  "ort": "Åkersberga",
+  "bildkategori": "bilverkstad",
+  "logo": "https://cdn.prod.website-files.com/68c7edb7b911622bbe3930ea/68caf837848606a701e0a1fc_akerstorp_logo.avif",
+  "bilder": [
+    "https://cdn.prod.website-files.com/68c7edb7b911622bbe3930ea/68caf8b3b457bbb25fb1ab5c_2xfront_NY-gigapixel.avif",
+    "https://cdn.prod.website-files.com/68c7edb7b911622bbe3930ea/68cc421a6eeb7c8cf93be3f1_Om_oss.avif"
+  ],
+  "rubrik": "Familjeägd bilverkstad i Åkersberga",
+  "intro": "Åkerstorp Bilverkstad tar hand om allt från vardagsbilar till entusiastbilar, med service, reparationer och motoroptimering.",
+  "tjanster": [
+    { "namn": "Bilservice", "text": "Från löpande underhåll till avancerade reparationer." },
+    { "namn": "Motoroptimering", "text": "Bättre prestanda och bränsleeffektivitet." },
+    { "namn": "Däckservice", "text": "Däckbyte, balansering, förvaring och nya däck." },
+    { "namn": "Mopedbilar", "text": "Service, reservdelar och reparationer av mopedbilar." }
+  ],
+  "om": "Åkerstorp Bilverkstad är ett familjeföretag i Åkersberga som drivs av Salam, Sizar och Simon Khawadja. Verkstaden har över 30 års erfarenhet.",
+  "fordelar": ["Inga dolda avgifter", "Personlig service", "Full insyn i arbetet och kostnaden"],
+  "telefon": "08-732 88 86",
+  "epost": "info@akerstorpbilverkstad.se",
+  "adress": "Centralvägen 69\n184 32 Åkersberga",
+  "oppettider": "Mån till fre 08.00 till 18.00\nLör 10.00 till 15.00"
+}

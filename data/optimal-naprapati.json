@@ -1,0 +1,26 @@
+{
+  "slug": "optimal-naprapati",
+  "foretag": "Optimal Naprapati Sweden AB",
+  "kortnamn": "Optimal Naprapati",
+  "bransch": "Naprapat",
+  "ort": "Stockholm",
+  "bildkategori": "klinik",
+  "logo": "https://optimalnaprapati.se/wp-content/uploads/2026/01/optimal-naprapati-240x119.png",
+  "bilder": [
+    "https://optimalnaprapati.se/wp-content/uploads/2026/01/naprapatstockholm-819x1024.jpg",
+    "https://optimalnaprapati.se/wp-content/uploads/2026/01/optimal_naprapati3-773x1024.png",
+    "https://optimalnaprapati.se/wp-content/uploads/2026/01/optimalnaprapati2.jpg"
+  ],
+  "rubrik": "Legitimerad naprapat i Stockholm",
+  "intro": "Optimal Naprapati ger personlig och evidensbaserad behandling för muskler och leder på Vidargatan.",
+  "tjanster": [
+    { "namn": "Naprapatbehandling", "text": "Mobilisering, massage och övningar för akuta och långvariga besvär." },
+    { "namn": "Idrottsskador", "text": "Manuell terapi och träningsprogram för vägen tillbaka efter skada." },
+    { "namn": "Friskvård", "text": "Regelbunden behandling för att förebygga besvär." }
+  ],
+  "om": "Kliniken drivs av Ronnie, legitimerad naprapat, sedan 2023. Innan dess arbetade han 13 år som brunnsborrare.",
+  "fordelar": ["Legitimerad naprapat", "Friskvårdsbidrag kan användas", "Evidensbaserad behandling"],
+  "telefon": "072-535 65 75",
+  "epost": "info@optimalnaprapati.se",
+  "adress": "Vidargatan 1\n113 27 Stockholm"
+}

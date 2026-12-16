@@ -1,0 +1,23 @@
+{
+  "slug": "sodertalje-motor-service",
+  "foretag": "Södertälje Motor & Service AB",
+  "kortnamn": "Södertälje Motor & Service",
+  "bransch": "Bilverkstad",
+  "ort": "Södertälje",
+  "bildkategori": "bilverkstad",
+  "logo": "https://amosbilverkstad.se/wp-content/uploads/sites/9/2026/04/Sodertaljeblack-e1777020489775.png",
+  "rubrik": "Din lokala bilverkstad i Södertälje",
+  "intro": "Södertälje Motor & Service servar, felsöker och reparerar personbilar av alla märken på Bergaholmsvägen.",
+  "tjanster": [
+    { "namn": "Bilservice", "text": "Service enligt tillverkarens intervaller för alla märken." },
+    { "namn": "Bilreparation", "text": "Från enklare arbeten till mekaniska fel." },
+    { "namn": "Bromsarbete", "text": "Byte av skivor och belägg och kontroll av bromsvätska." },
+    { "namn": "Oljebyte", "text": "Rätt olja och filter, tar normalt 30 till 60 minuter." },
+    { "namn": "Felsökning", "text": "Avläsning av felkoder från bilens styrsystem." }
+  ],
+  "om": "Södertälje Motor & Service är en lokal bilverkstad på Bergaholmsvägen i Södertälje.",
+  "fordelar": ["Prisbesked innan arbetet startar", "Alla bilmärken"],
+  "telefon": "076-022 74 70",
+  "epost": "info@amosbilverkstad.se",
+  "adress": "Bergaholmsvägen 15\nSödertälje"
+}

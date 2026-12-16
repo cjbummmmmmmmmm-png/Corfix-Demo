@@ -1,0 +1,25 @@
+{
+  "slug": "roslagsbageriet",
+  "foretag": "Roslagsbageriet",
+  "kortnamn": "Roslagsbageriet",
+  "bransch": "Bageri",
+  "ort": "Norrtälje",
+  "bildkategori": "cafe",
+  "logo": "https://roslagsbageriet.se/assets/logo-D1exegPS.jpg",
+  "bilder": ["https://roslagsbageriet.se/og-roslagsbageriet.jpg", "https://roslagsbageriet.se/kurser/surdegsbrod.webp"],
+  "rubrik": "Hantverksbageri med surdeg i Norrtälje",
+  "intro": "Roslagsbageriet bakar från grunden och erbjuder bröd, fika, tårtor och catering.",
+  "tjanster": [
+    { "namn": "Bageri", "text": "Mackor, bröd och fika." },
+    { "namn": "Tårtor", "text": "Klassiska och moderna tårtor som monteras för hand." },
+    { "namn": "Smörgåstårtor", "text": "Smörgåstårtor i storlekar från 10 till 20 bitar." },
+    { "namn": "Catering", "text": "Catering för fest och möte, planerad tillsammans med dig." },
+    { "namn": "Kurser", "text": "Bageriet håller även egna kurser." }
+  ],
+  "om": "Roslagsbageriet är ett hantverksbageri i Norrtälje som bakar från grunden. Surdegsbröden får jäsa länge.",
+  "fordelar": ["Bakat från grunden", "Surdeg med lång jäsning", "Lokalt hantverk"],
+  "telefon": "0176-22 31 60",
+  "epost": "info@roslagsbageriet.se",
+  "adress": "Baldersgatan 16D\n761 50 Norrtälje",
+  "oppettider": "Mån till fre 05.15 till 16.00\nLör 08.00 till 14.00"
+}

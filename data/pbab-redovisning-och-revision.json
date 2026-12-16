@@ -1,0 +1,23 @@
+{
+  "slug": "pbab-redovisning-och-revision",
+  "foretag": "PBAB Redovisning och Revision AB",
+  "kortnamn": "PBAB",
+  "bransch": "Redovisning",
+  "ort": "Sköndal",
+  "bildkategori": "redovisning",
+  "logo": "https://pbab.se/wp-content/uploads/2023/04/cropped-cropped-2019-PBAB-Logo-bild-001b-1-75x75.png",
+  "rubrik": "Redovisning och revision i Sköndal",
+  "intro": "PBAB hjälper företagare med redovisning, revision och rådgivning, anpassat efter verksamheten.",
+  "tjanster": [
+    { "namn": "Redovisning", "text": "Löpande bokföring med analys och råd." },
+    { "namn": "Revision", "text": "Oberoende granskning av företagets räkenskaper." },
+    { "namn": "Rådgivning", "text": "Råd om bolagsstart, generationsskifte, skatt och pension." },
+    { "namn": "Ekonomisk PT", "text": "Regelbundna planeringsmöten och hjälp med digitala verktyg." },
+    { "namn": "Hållbarhet", "text": "Frivillig hållbarhetsrapportering med nulägesanalys och handlingsplan." }
+  ],
+  "om": "PBAB grundades 1968 och har kontor på Sköndalsvägen i Sköndal.",
+  "fordelar": ["Grundat 1968", "Digital signering med BankID", "Stöd i Fortnox och Visma"],
+  "telefon": "08-604 43 30",
+  "epost": "info@pbab.se",
+  "adress": "Sköndalsvägen 77\nSköndal"
+}

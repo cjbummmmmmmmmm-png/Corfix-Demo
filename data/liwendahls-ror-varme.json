@@ -1,0 +1,31 @@
+{
+  "slug": "liwendahls-ror-varme",
+  "foretag": "Liwendahls Rör & Värme AB",
+  "kortnamn": "Liwendahls Rör & Värme",
+  "bransch": "Rörmokare",
+  "ort": "Värmdö",
+  "bildkategori": "rormokare",
+  "bilder": [
+    "https://www-static.liwendahls.se/wp-content/uploads/2024/05/Gruppbild-scaled.jpeg",
+    "https://www-static.liwendahls.se/wp-content/uploads/2024/04/IMG_1363-scaled.jpg",
+    "https://www-static.liwendahls.se/wp-content/uploads/2021/01/IMG_48993-scaled.jpg",
+    "https://www-static.liwendahls.se/wp-content/uploads/2024/04/PHOTO-2023-11-01-14-38-41.jpg",
+    "https://www-static.liwendahls.se/wp-content/uploads/2021/01/Foto-2017-02-09-14-41-24-scaled.jpg",
+    "https://www-static.liwendahls.se/wp-content/uploads/2024/04/PHOTO-2023-11-02-14-41-36.jpg"
+  ],
+  "rubrik": "Familjeägd rörfirma på Värmdö",
+  "intro": "Liwendahls hjälper till med allt inom värme, vatten och sanitet, från byte av en kran till mellanstora entreprenader.",
+  "tjanster": [
+    { "namn": "VVS-service", "text": "Felsökning, underhåll och byte av kranar, stort som smått." },
+    { "namn": "Entreprenad", "text": "Små och mellanstora entreprenader." },
+    { "namn": "Fastighetsservice", "text": "Löpande VVS-arbete för fastigheter." },
+    { "namn": "Värmepumpar", "text": "Arbeten inom värme och kylsystem." },
+    { "namn": "Vattenrening", "text": "Vattenrening i samarbete med Filtrena." },
+    { "namn": "Renovering", "text": "Ombyggnationer och renoveringar, även med ROT." }
+  ],
+  "om": "Liwendahls är ett familjeföretag med fem anställda som utgår från Gustavsberg på Värmdö. Företaget är auktoriserat enligt Säker Vatten.",
+  "fordelar": ["Auktoriserat Säker Vatten-företag", "Kommer på avtalad tid", "Återkommer oftast inom 24 timmar"],
+  "telefon": "08-570 200 25",
+  "epost": "info@liwendahls.se",
+  "adress": "Hagabergsvägen 9\n139 35 Värmdö"
+}

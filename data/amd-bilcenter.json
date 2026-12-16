@@ -1,0 +1,25 @@
+{
+  "slug": "amd-bilcenter",
+  "foretag": "AMD Bilcenter AB",
+  "kortnamn": "AMD Bilcenter",
+  "bransch": "Bilverkstad",
+  "ort": "Skogås",
+  "bildkategori": "bilverkstad",
+  "logo": "https://amdbilcenter.se/wp-content/uploads/2020/10/AMD-logo-1_vec_new_75-e1602143854348.png",
+  "rubrik": "Service och bilreparationer i Skogås",
+  "intro": "AMD Bilcenter servar och reparerar bilar av alla märken, från bromsar och däck till plåt och lack.",
+  "tjanster": [
+    { "namn": "Bilservice", "text": "Service på alla bilmärken enligt tillverkarens intervaller." },
+    { "namn": "Bromsar", "text": "Kontroll och reparation, bara det som behövs byts ut." },
+    { "namn": "Bildiagnos", "text": "Felsökning med dator och moderna verktyg." },
+    { "namn": "Plåt och lack", "text": "Reparation av krockskador, bucklor och rost." },
+    { "namn": "Däckservice", "text": "Däckbyte, balansering, förvaring och lagning av punktering." },
+    { "namn": "AC-service", "text": "Kontroll och rengöring av klimatanläggningen." }
+  ],
+  "om": "AMD Bilcenter är en Meca-auktoriserad verkstad på Fräsarvägen i Skogås. Verkstaden lägger vikt vid ärlighet, öppenhet och vänlig service.",
+  "fordelar": ["Garanti på arbete och delar", "Service på alla bilmärken", "Även begagnade bilar och reservdelar"],
+  "telefon": "08-515 101 40",
+  "epost": "info@amdbilcenter.se",
+  "adress": "Fräsarvägen 3\n142 50 Skogås",
+  "oppettider": "Mån till fre 8.00 till 17.00"
+}

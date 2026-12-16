@@ -1,0 +1,24 @@
+{
+  "slug": "alvsjo-frisorsalong",
+  "foretag": "Älvsjö Frisörsalong AB",
+  "kortnamn": "Älvsjö Frisörsalong",
+  "bransch": "Frisör",
+  "ort": "Älvsjö",
+  "bildkategori": "frisor",
+  "logo": "https://www.alvsjofrisor.se/Logo.svg",
+  "bilder": ["https://www.alvsjofrisor.se/storage/cache/images/000/001/lvsjoefrisoersalong-start,medium_large.1508847695.jpg"],
+  "rubrik": "Din frisörsalong i Älvsjö",
+  "intro": "Älvsjö Frisörsalong erbjuder klippning, färg, styling och skönhetsbehandlingar i Älvsjöstaden.",
+  "tjanster": [
+    { "namn": "Klippning", "text": "Klippning hos utbildade frisörer." },
+    { "namn": "Färg och blekning", "text": "Färgning och blekning av hår." },
+    { "namn": "Hårvård och styling", "text": "Vård och styling av håret." },
+    { "namn": "Skönhetsbehandlingar", "text": "Skönhetsbehandlingar i salongen." }
+  ],
+  "om": "Älvsjö Frisörsalong drivs av ett glatt gäng utbildade frisörer. Salongen ligger på Götalandsvägen i Älvsjöstaden.",
+  "fordelar": ["Utbildade frisörer", "Öppet även lördagar"],
+  "telefon": "08-647 40 70",
+  "epost": "info@alvsjofrisor.se",
+  "adress": "Götalandsvägen 225A\n125 31 Älvsjö",
+  "oppettider": "Mån till fre 10.00 till 19.00\nLör 10.00 till 17.00"
+}
