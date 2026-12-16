@@ -13,10 +13,10 @@ För att testa lokalt: `node build.js data/<slug>.json _site`
 ## Fält i datafilen
 
 - `foretag`, `kortnamn`, `slug`, `bransch`, `ort`
-- `bildkategori`: elektriker, rormokare, malare, bygg, frisor, skonhet, klinik, redovisning, bilverkstad, stad, butik, gym, cafe, restaurang eller kontor
-- `farg` (huvudfärg från logga eller hemsida, t.ex. #2546f0) och `farg2` (andra färgen i loggan, valfri)
+- `bildkategori`: elektriker, rormokare, malare, bygg, frisor, skonhet, klinik, redovisning, bilverkstad, stad, butik, gym, cafe, restaurang, kontor eller ovrigt (neutral sida för alla andra branscher). Styr layout, typsnitt, öppningsanimation och exempelbilder.
+- `farg`: företagets huvudfärg som hexkod, t.ex. #c8102e. Saknas den hämtas färgen ur loggan när sidan byggs, och går inte det används en branschfärg. Aldrig CorFix blå.
 - `logo`: adress till loggan. Saknas den, eller går den inte att ladda, visas förkortningen.
-- `bilder`: adresser till företagets egna bilder. Saknas de används exempelbilder från Unsplash.
+- `bilder`: adresser till företagets egna bilder. Saknas de används exempelbilder från Unsplash, eller mönster i företagets färg för ovrigt.
 - `rubrik`, `intro`, `om`, `fordelar`, `steg`
 - `tjanster`: lista med `namn`, `text` och `bild` (bild per tjänst, valfri)
 - `telefon`, `epost`, `adress`, `oppettider`
