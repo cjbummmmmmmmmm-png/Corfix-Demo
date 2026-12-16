@@ -11,6 +11,9 @@ const [dataFile, outDir = 'site'] = args.filter(a => !a.startsWith('--'));
 if (!dataFile) { console.error('Användning: node build.js data.json [utmapp] [--inline]'); process.exit(1); }
 const d = JSON.parse(fs.readFileSync(dataFile, 'utf8'));
 const STOCK = JSON.parse(fs.readFileSync(path.join(__dirname, 'bilder.json'), 'utf8'));
+const { fargUrLogga } = require('./logga.js');
+// Färger som lästs av för hand, för loggor i jpg, webp och avif
+const FARGER = JSON.parse(fs.readFileSync(path.join(__dirname, 'farger.json'), 'utf8'));
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const slugify = s => String(s).toLowerCase()
@@ -38,30 +41,6 @@ const STIL = {
   cafe: s_('mat', '#7a4423'), restaurang: s_('mat', '#7d2030'), butik: s_('mat', '#42602f'), gym: s_('mat', '#dd4122', 'hantverk')
 };
 
-// Loggans tydligaste färg. Vitt, svart och grått räknas inte. Kräver paketet sharp, annars används branschfärgen.
-async function fargUrLogga(url) {
-  if (!url) return '';
-  try {
-    const sharp = require('sharp');
-    const r = isUrl(url) ? Buffer.from(await (await fetch(url, { signal: AbortSignal.timeout(15000) })).arrayBuffer()) : fs.readFileSync(url);
-    const { data } = await sharp(r).resize(120, 120, { fit: 'inside' }).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
-    const hink = new Map(); let synliga = 0;
-    for (let i = 0; i < data.length; i += 4) {
-      const [R, G, B, A] = data.subarray(i, i + 4);
-      if (A < 200) continue;
-      const hi = Math.max(R, G, B), lo = Math.min(R, G, B), m = (hi / 255 - lo / 255);
-      if (lo < 240) synliga++;
-      if (m < .15) continue;
-      const h = hi === R ? ((G - B) / (hi - lo) + 6) % 6 : hi === G ? (B - R) / (hi - lo) + 2 : (R - G) / (hi - lo) + 4;
-      const k = Math.round(h * 4) % 24, v = hink.get(k) || [0, 0, 0, 0, 0];
-      const w = m * m; v[0] += R * w; v[1] += G * w; v[2] += B * w; v[3] += w; v[4]++; hink.set(k, v);
-    }
-    const b = [...hink.values()].sort((x, y) => y[3] - x[3])[0];
-    if (!b || b[4] < synliga * .04) return '';
-    return '#' + b.slice(0, 3).map(x => Math.round(x / b[3]).toString(16).padStart(2, '0')).join('');
-  } catch { return ''; }
-}
-
 async function main() {
   if (!d.foretag) throw new Error('Fältet "foretag" saknas');
   const slug = d.slug || slugify(d.foretag);
@@ -69,14 +48,14 @@ async function main() {
   const stil = STIL[d.bildkategori] || STIL.ovrigt;
   const hex = h => /^#[0-9a-f]{6}$/i.test(h || '') ? h : '';
   // Färgen hämtas i tur och ordning från: datafilen, företagets logga, branschens färg. Aldrig CorFix blå.
-  const loggfarg = hex(d.farg) ? '' : await fargUrLogga(d.logo);
-  const accent = hex(d.farg) || loggfarg || stil.farg;
-  console.log('  färg:', accent, hex(d.farg) ? '(datafil)' : loggfarg ? '(logga)' : '(bransch)');
+  const angiven = hex(d.farg) || hex(FARGER[slug]);
+  const loggfarg = angiven ? '' : await fargUrLogga(d.logo);
+  const accent = angiven || loggfarg || stil.farg;
+  console.log('  färg:', accent, angiven ? '(datafil)' : loggfarg ? '(logga)' : '(bransch)');
   const onAccent = lum(accent) > .2 ? '#141414' : '#fff';
   // Mörkare version av färgen för text på ljus bakgrund om färgen är för ljus
   const accentInk = lum(accent) > .17 ? `color-mix(in srgb,${accent} 55%,#000)` : accent;
   const kortnamn = d.kortnamn || d.foretag.replace(/\s+(AB|HB|KB)$/i, '');
-  const initialer = kortnamn.split(/\s+/).map(w => w[0]).join('').slice(0, 2).toUpperCase();
   const tel = d.telefon ? String(d.telefon) : '';
   const telHref = tel.replace(/[^\d+]/g, '');
   const ort = d.ort || '';
@@ -129,15 +108,9 @@ async function main() {
   if (inline && logo) logo = (await toData(logo)) || '';
 
   const img = (b, cls = '', alt = '') => `<figure class="ph ${cls}"><img src="${esc(b.src)}" alt="${esc(alt)}" loading="${cls.includes('m') ? 'eager' : 'lazy'}"${b.fallback ? ` data-fb="${esc(b.fallback)}"` : ''}></figure>`;
-  const ikon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   const allaEgna = bilder.every(b => b.egen);
 
   const tjListor = tjanster.length ? tjanster : [1, 2, 3].map(n => ({ namn: `Tjänst ${n}`, text: '', demo: true }));
-  const stegLista = steg.length ? steg : [
-    { namn: 'Hör av dig', text: 'Ring eller mejla oss.', demo: true },
-    { namn: 'Få ett pris', text: 'Tydligt pris innan vi börjar.', demo: true },
-    { namn: 'Klart', text: 'Vi gör jobbet, du blir nöjd.', demo: true }
-  ];
 
   const [fDisp, nDisp, fText, nText, vikt, sparr, rad] = stil.typ;
   const L = stil.layout;
@@ -253,12 +226,12 @@ ${rutor ? `.tj .g{margin-top:clamp(28px,4vw,52px)}.kort{position:sticky;top:96px
 .kort:nth-child(3n+2)>div{background:var(--a);color:var(--on)}.kort:nth-child(3n)>div{background:var(--ink);color:#fff}
 .kort:not(:last-child){margin-bottom:14svh}.kort .t{align-self:start;padding:clamp(24px,4vw,56px)}.kort h3{font-size:clamp(34px,4.6vw,${stil.typ === T.hantverk ? 76 : 58}px);line-height:1;margin-bottom:14px}.kort p{font-size:18px;max-width:34ch}
 .js .kort img{transform:scale(1.22);transition:transform 1.5s cubic-bezier(.2,.8,.2,1)}.js .kort.syns img{transform:none}
-@media(max-width:820px){.kort{top:82px}.kort>div{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto;grid-template-rows:auto minmax(0,1fr);height:min(540px,calc(100svh - 130px))}}`
+@media(max-width:820px){.kort{top:82px}.kort>div{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr);height:min(540px,calc(100svh - 130px))}}`
 : bok ? `.bok{list-style:none;margin:clamp(28px,4vw,52px) 0 0;padding:0}.bok li{position:relative;border-top:1px solid var(--line)}.bok li:last-child{border-bottom:1px solid var(--line)}
 .bok li::before{content:'';position:absolute;inset:0;background:var(--a);transform:scaleX(0);transform-origin:0 50%;transition:transform .6s cubic-bezier(.7,0,.15,1)}.bok li.pa::before{transform:none}
 .bok .in{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:8px 40px;align-items:center;padding-block:clamp(24px,3.2vw,46px);transition:color .4s}.bok li.pa .in{color:var(--on)}
 .bok h3{font-size:clamp(29px,4vw,56px);line-height:1.05}.bok p{font-size:18px}@media(max-width:820px){.bok .in{grid-template-columns:1fr}}`
-: `.tj .g{display:grid;grid-template-columns:${L === 'salong' ? 'minmax(0,7fr) minmax(0,5fr)' : 'minmax(0,5fr) minmax(0,7fr)'};gap:clamp(24px,6vw,90px);align-items:start;margin-top:clamp(28px,4vw,52px)}
+: `.tj .g{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,6vw,90px);align-items:start;margin-top:clamp(28px,4vw,52px)}
 .tj.salong .s{order:2}.s{position:sticky;top:110px;height:min(600px,calc(100vh - 170px))}.s .ph{position:absolute;inset:0;border-radius:var(--r);opacity:0;will-change:opacity}.s .ph.sedd{opacity:1}
 .tj ul{list-style:none;margin:0;padding:0}.tj li{padding-block:clamp(26px,3.4vw,44px);border-top:1px solid var(--line);color:var(--mut);transition:color .4s}.tj li:last-child{border-bottom:1px solid var(--line)}
 .tj li h3{font-size:clamp(28px,3.6vw,46px);margin-bottom:8px;transition:transform .6s cubic-bezier(.2,.8,.2,1)}.tj li.pa{color:var(--ink)}.tj li.pa h3{color:var(--ai);transform:translateX(14px)}
@@ -292,7 +265,7 @@ ${(() => {
     return `<header class="hero">${f}<div class="in"><div class="ht">${h1}${lead}${act('')}</div></div></header>`;
   })()}
 ${bok ? `<section class="tj bokf" id="tjanster"><div class="in"><h2>Det här hjälper vi till med</h2></div><ul class="bok">${tjListor.map((t, i) => `<li${i ? '' : ' class="pa"'}><div class="in">${tjText(t)}</div></li>`).join('')}</ul></section>` : `<section class="tj ${L}" id="tjanster"><div class="in">
-<h2>${L === 'kontor' ? 'Det här hjälper vi till med' : 'Det här gör vi'}</h2>
+<h2>Det här gör vi</h2>
 ${rutor ? `<div class="g">${tjListor.map((t, i) => `<div class="kort"><div><div class="t">${tjText(t)}</div>${foto(bilder[4 + i], '', t.namn)}</div></div>`).join('')}</div>`
     : `<div class="g"><div class="s">${tjListor.map((t, i) => foto(bilder[4 + i], i ? 'm' : 'm sedd', t.namn)).join('')}</div><ul>${tjListor.map((t, i) => `<li${i ? '' : ' class="pa"'}>${tjText(t)}</li>`).join('')}</ul></div>`}
 </div></section>`}
@@ -317,7 +290,7 @@ ${steg.length ? `<section class="tj"><div class="in" style="display:block"><h2>S
     setTimeout(() => { if (im.dataset.fb && !ok() && im.getBoundingClientRect().top < innerHeight * 2) byt(im); }, 8000);
   });
   const $ = q => document.querySelector(q), $$ = q => [...document.querySelectorAll(q)], klam = x => Math.max(0, Math.min(1, x));
-  const rorelse = document.documentElement.classList.contains('js'), hero = $('.hero'), hb = $('.hero .ph'), hi = $('.hero img');
+  const rorelse = document.documentElement.classList.contains('js'), hero = $('.hero'), hi = $('.hero img');
   // Starta öppningen när bilden finns, senast efter 2,5 sekunder
   const start = () => hero.classList.add('go');
   if (!hi || hi.complete) start(); else { hi.addEventListener('load', start); hi.addEventListener('error', start); setTimeout(start, 2500); }
